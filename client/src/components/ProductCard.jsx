@@ -29,7 +29,8 @@ const ProductCard = ({ product }) => {
     }
 
     return (
-        <div className='product-card' onClick={() => navigate(`/product/${product._id}`)}>
+        <div className='product-card' onClick={() => navigate(`/product/${product._id}`)} 
+        data-storepulse-product-id={product._id} data-storepulse-product-name={product.name}>
             <div className='product-img-wrapper'>
                 <img src={product.image} alt={product.name} />
             </div>
